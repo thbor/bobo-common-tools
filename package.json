@@ -9,7 +9,7 @@
     "build": "tsc"
   },
   "keywords": [],
-  "author": "",
+  "author": "thbor",
   "license": "ISC",
   "packageManager": "pnpm@10.27.0",
   "dependencies": {

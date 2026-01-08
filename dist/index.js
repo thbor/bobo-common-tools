@@ -1,8 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.test = test;
-function test() {
+exports.default = print;
+function print() {
     console.log('this is bobo');
 }
-test();
 //# sourceMappingURL=index.js.map

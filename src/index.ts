@@ -1,4 +1,4 @@
-export function test(){
+export default function print(){
   console.log('this is bobo')
 }
-test()
+
