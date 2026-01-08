@@ -1,4 +1,1 @@
-export default function print(){
-  console.log('this is bobo')
-}
-
+export const print = () => {console.log('this is bobo test')}

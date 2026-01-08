@@ -1,6 +1,6 @@
 {
-  "name": "tools-common",
-  "version": "1.0.0",
+  "name": "tools-common-bobo",
+  "version": "1.0.4",
   "description": "",
   "main": "dist/index.js",
   "types": "dist/index.d.js",
